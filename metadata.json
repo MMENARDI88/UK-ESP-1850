@@ -1,0 +1,6 @@
+{
+  "name": "Atlante 1850–1900 · Regno Unito e Spagna",
+  "description": "Atlante storico comparativo interattivo sulla seconda metà dell'Ottocento nel Regno Unito e in Spagna per studenti delle superiori e universitari.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
